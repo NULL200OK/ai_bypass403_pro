@@ -41,7 +41,7 @@ An intelligent, adaptive **403 Forbidden bypass tool** that uses AI‑driven str
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/ai_bypass403_pro/ai-bypass-403.git
+   git clone https://github.com/NULL200OK/ai-bypass-403.git
    cd ai-bypass-403
 
 2. **Create a virtual environment (optional but recommended)**
